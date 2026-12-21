@@ -7,23 +7,23 @@ class Artio < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ibrahimsn98/artio/releases/download/v0.2.0/artio_0.2.0_darwin_arm64.tar.gz"
-      sha256 "6155fdd5aa1713425227f636ad8455949aa76d026c114a54dcbb22cca0893ec5"
+      url "https://github.com/ibrahimsn98/artio/releases/download/v0.3.0/artio_0.3.0_darwin_arm64.tar.gz"
+      sha256 "4dfded4ac14ebe4aa4274d921e7b22beca5179103f49facc9146187db8d7b342"
     end
     on_intel do
-      url "https://github.com/ibrahimsn98/artio/releases/download/v0.2.0/artio_0.2.0_darwin_amd64.tar.gz"
-      sha256 "c13ddc801ec5476fc589146aec122ad8abd8d368accdfec7cd3b33eb96b01e4f"
+      url "https://github.com/ibrahimsn98/artio/releases/download/v0.3.0/artio_0.3.0_darwin_amd64.tar.gz"
+      sha256 "5dc69517963201799fd0c61027dfd2748fab367296d5dab003f5efbf0c327a66"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ibrahimsn98/artio/releases/download/v0.2.0/artio_0.2.0_linux_arm64.tar.gz"
-      sha256 "8fbd1dcd3f75906077258e2ec35acfda22654b20708da6bc7e6b7376fb446220"
+      url "https://github.com/ibrahimsn98/artio/releases/download/v0.3.0/artio_0.3.0_linux_arm64.tar.gz"
+      sha256 "a8501fbd3868d8474d750c424f0cb6b85547836639dbe8f79d94996ae95db17f"
     end
     on_intel do
-      url "https://github.com/ibrahimsn98/artio/releases/download/v0.2.0/artio_0.2.0_linux_amd64.tar.gz"
-      sha256 "6dc829823a4d2deabf075b0dafe4e281fe585e184da2e667d2663c556133a2e9"
+      url "https://github.com/ibrahimsn98/artio/releases/download/v0.3.0/artio_0.3.0_linux_amd64.tar.gz"
+      sha256 "86d3cf0acbd1ac824b4fdc1a6a3b063df7482b218b8f92cc8738b103b7581f82"
     end
   end
 
